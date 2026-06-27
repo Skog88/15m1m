@@ -18,3 +18,18 @@ logs/
 # Environment
 .env
 *.env
+
+# Generated data — never commit, re-fetch or re-run on each machine
+mt5_rectangle_ai/data/historical/
+mt5_rectangle_ai/data/screenshots/
+mt5_rectangle_ai/data/exports/
+mt5_rectangle_ai/data/backups/
+mt5_rectangle_ai/data/emergency_logs/
+mt5_rectangle_ai/data/reports/backtests/
+mt5_rectangle_ai/data/reports/daily/
+mt5_rectangle_ai/data/reports/weekly/
+mt5_rectangle_ai/data/reports/model_feedback/
+mt5_rectangle_ai/data/reports/phase_status_report.md
+
+# Generated chart images
+mt5_rectangle_ai/vision_charts/
